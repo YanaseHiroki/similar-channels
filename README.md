@@ -38,3 +38,7 @@ zip -X ../similar-channels.zip manifest.json background.js core.js content.js
 - YouTube の非公式な窓口を使っているため、仕様変更で動かなくなることがあります。
 - 登録一覧は最初の1ページだけを読むため、登録数が多いと登録済みのチャンネルが候補に残ることがあります。
 - 言語と地域は日本向けに固定しています。
+
+## ライセンス
+
+[MIT](LICENSE)
